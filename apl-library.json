@@ -1,0 +1,20 @@
+{
+  "name": "wsaccel",
+  "package": "wsaccel",
+  "version": "1.0.0",
+  "title": "مكتبة wsaccel — مكتبة wsaccel للغة APL للغة APL",
+  "description": "مكتبة wsaccel للغة APL. كلمات عربية للغة APL تلف حزمة wsaccel.",
+  "entry": "wsaccel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wsaccel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wsaccel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wsaccel"
+}
