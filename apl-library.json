@@ -3,7 +3,7 @@
  "package": "wsaccel",
  "version": "1.0.0",
  "title": "مكتبة wsaccel للغة APL",
- "description": "مكتبة wsaccel للغة APL. كلمات عربية للغة APL تلف حزمة wsaccel.",
+ "description": "تسريع معالجة WebSocket بأسماء عربية: الترميز والأقنعة.",
  "entry": "wsaccel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
